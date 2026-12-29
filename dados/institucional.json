@@ -1,0 +1,33 @@
+{
+  "historia": "https://portal.pi.gov.br/jucepi/historia/",
+  "missaoFonte": "https://portal.pi.gov.br/jucepi/missao-visao-e-competencia/",
+  "apresentacao": "Com sede em Teresina, a Junta Comercial atua em todo o Piauí. É uma autarquia estadual responsável pelo registro empresarial e por atividades ligadas ao comércio.",
+  "missao": "Apoiar o desenvolvimento do Piauí por meio do registro empresarial, da habilitação de auxiliares do comércio e da orientação das atividades mercantis.",
+  "visao": "Ser referência em gestão pública ágil, atender às expectativas dos usuários e promover o bem-estar da equipe.",
+  "competencias": "Registrar empresas e agentes auxiliares do comércio, arquivar atos empresariais e autenticar instrumentos de escrituração, entre outras atribuições.",
+  "marcos": [
+    [
+      "21 de junho de 1892",
+      "A Lei nº 10 criou a Junta Comercial para registrar o comércio e suas práticas no Piauí."
+    ],
+    [
+      "2015",
+      "A Junta iniciou a transformação digital dos serviços de registro."
+    ],
+    [
+      "2016",
+      "O lançamento do Piauí Digital integrou o registro empresarial à Redesim."
+    ],
+    [
+      "2023",
+      "A Junta passou a integrar a estrutura administrativa da Secretaria da Fazenda do Piauí."
+    ]
+  ],
+  "manifestacoes": {
+    "Solicitação": "Peça uma providência relacionada a um serviço.",
+    "Reclamação": "Relate uma insatisfação com o atendimento ou serviço.",
+    "Sugestão": "Proponha uma melhoria.",
+    "Elogio": "Reconheça um atendimento ou serviço.",
+    "Denúncia": "Comunique uma possível irregularidade no ambiente oficial."
+  }
+}

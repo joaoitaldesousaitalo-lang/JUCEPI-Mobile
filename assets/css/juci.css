@@ -1,0 +1,88 @@
+/* O painel usa o viewport visual para acompanhar o teclado virtual. */
+#chat{position:fixed;inset:var(--offset,0) 0 auto auto;margin:0;width:min(100%,494px);height:var(--height,100dvh);max-width:none;max-height:none;padding:0;border:none;border-radius:0;font-size:.94rem;box-shadow:-12px 0 52px #00234526}
+#chat[open]{display:flex;flex-direction:column}
+#chat::backdrop{background:#001e4480;backdrop-filter:blur(3px)}
+body:has(#chat[open]) :is(.float,#hello){display:none}
+#chat button,#hello button{font-size:.84rem;min-height:44px;line-height:1.28}
+#chat button:focus-visible{outline-offset:-3px}
+#chat svg{width:20px;height:20px}
+#chat img{margin:0;width:38px;height:38px;flex:none}
+.chat-head,.chat-head small,.line,.typing,#chat form,.stamp,.chat-card strong,.chat-options,.rating{display:flex;align-items:center;gap:6px}
+.chat-head{padding:calc(13px + env(safe-area-inset-top)) 7px 13px;color:white;background:linear-gradient(120deg,#003b73,#0056a6);flex:none}
+.chat-head>div{flex:1;line-height:1.25}
+.chat-head strong{font-size:1.18rem;letter-spacing:-.03em}
+.chat-head span,.chat-head small{font-size:.73rem;display:block;color:white}
+.chat-head small{display:flex;margin-top:4px}
+.chat-head small:before,.float:after{content:'';display:block;width:8px;height:8px;background:#58eeb3;border-radius:50%}
+#chat .chat-head img{width:49px;height:49px;background:#ffffff25;border-radius:50%}
+.chat-head button:first-child svg{transform:rotate(180deg)}
+.chat-head button,#chat form button{width:44px;flex:none;border-radius:50%}
+.chat-head button:hover{background:#ffffff25}
+.chat-options{position:absolute;top:calc(64px + env(safe-area-inset-top));right:10px;flex-direction:column;align-items:stretch;background:var(--paper);padding:10px;border:1px solid var(--line);border-radius:15px;box-shadow:0 10px 36px #0019342b;z-index:1;max-height:65%;overflow:auto}
+.chat-warning,.chat-info:not(:empty),.chat-offline{padding:9px 16px;font-size:.76rem;text-align:center;background:var(--light);color:var(--navy)}
+.chat-offline{font-weight:650}
+.log{flex:1;min-height:0;overflow:auto;overscroll-behavior:contain;background:radial-gradient(#7fabe51a 1px,transparent 1px) 0 0/16px 16px,var(--bg);padding:16px 12px;scrollbar-width:thin}
+.line>img{position:sticky;top:0}
+.line,.typing{align-items:flex-start;margin-bottom:15px}
+.bubble{max-width:calc(100% - 45px);padding:15px 15px 3px;background:var(--paper);border:1px solid var(--line);border-radius:4px 20px 20px 20px;box-shadow:var(--shadow);line-height:1.52}
+.speech{white-space:pre-wrap;overflow-wrap:anywhere}
+.mine{justify-content:flex-end}
+.mine .bubble{background:#0056a6;color:white;border-radius:20px 4px 20px 20px}
+.stamp{justify-content:space-between;font-size:.72rem;color:var(--muted)}
+.mine .stamp{justify-content:end;color:inherit;padding:4px 0}
+#chat .stamp button{font-size:.73rem;padding:0;color:var(--blue)}
+.choices,.chat-confirm,.suggest,.chat-card,.rating{margin-top:12px}
+.choices,.rating{display:flex;flex-wrap:wrap;gap:6px}
+#chat .bubble button:not([data-chat=copy]),.suggest button,.chat-confirm button{border:1px solid var(--line);border-radius:14px;color:var(--blue);background:var(--light);padding:9px 12px}
+#chat .bubble>button{margin:6px 4px 0 0}
+.chat-card{padding:12px;border-radius:15px;background:var(--bg);border:1px solid var(--line)}
+.chat-card strong{color:var(--navy)}
+.chat-card p,.rating{font-size:.82rem;margin:8px 0}
+.chat-card button{width:100%;margin:3px 0}
+#chat .chat-card button[data-chat^="out:"]{background:#0056a6;color:white}
+.chat-card [aria-pressed=true] svg{fill:currentColor}
+.rating{border-top:1px solid var(--line);padding-top:10px}
+.chat-confirm,.suggest{margin:0;padding:10px 15px;max-height:32%;overflow:auto}
+.chat-confirm button{margin:6px}
+.suggest .choices{margin:0}
+#chat form{padding:12px 10px calc(12px + env(safe-area-inset-bottom));border-top:1px solid var(--line);background:var(--paper)}
+#chat textarea{box-sizing:border-box;resize:none;font:inherit;font-size:max(1rem,16px);min-width:0;min-height:46px;padding:11px 12px;background:var(--bg);color:var(--text);border-radius:18px;border:1px solid var(--line);flex:1}
+#chat textarea::placeholder{color:var(--muted)}
+#chat form button{background:var(--light);color:var(--blue);font-size:1.45rem}
+#chat form .send{background:#0056a6;color:white}
+.typing span{background:var(--paper);border-radius:15px;padding:8px 12px}
+.typing i{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--blue);margin:2px}
+.float{bottom:calc(var(--nav) + 12px);background:#0056a6;right:12px;width:54px;height:54px}
+.float:after{position:absolute;bottom:1px;right:0;width:12px;height:12px;border:2px solid var(--paper)}
+#hello{display:flex;position:fixed;bottom:calc(var(--nav) + 16px);right:74px;z-index:4;border:1px solid var(--line);background:var(--paper);color:var(--blue);padding-left:8px;box-shadow:0 6px 24px #002d5725;border-radius:18px 18px 4px 18px}
+#hello button:last-child{width:44px;font-size:1.3rem}
+nav{padding-right:1%}
+body:has(.search:focus-within) :is(#hello,.float){visibility:hidden}
+@media(max-width:1260px){
+ .float{right:6px;width:48px;height:48px}
+ #hello{right:60px;bottom:calc(var(--nav) + 13px)}
+}
+.contrast #chat :is(.chat-head,.mine .bubble,.send,button[data-chat^="out:"]){background:black;color:white;border:1px solid white}
+@media(max-width:759px){#chat{width:100%}}
+@media(max-width:389px){
+#chat .chat-head img{width:38px;height:38px}
+.chat-head,#chat form{gap:2px}
+.log{padding:12px 7px}
+.bubble{padding:12px 10px 3px}
+#chat form{padding-inline:4px}
+}
+@media(max-height:500px){
+.chat-head{padding:2px 6px}
+.chat-head span,.chat-warning{display:none}
+.chat-options{top:48px}
+#chat form{padding-block:4px}
+}
+@media(prefers-reduced-motion:no-preference){
+.line,.typing,#hello,.chat-options{animation:enter .23s ease-out}
+#chat[open]{animation:arrive .24s ease-out}
+.typing i{animation:bounce 1s infinite}
+.typing i:nth-child(2){animation-delay:.15s}
+.typing i:nth-child(3){animation-delay:.3s}
+}
+@keyframes arrive{from{opacity:.5;transform:translateX(18px)}}
+@keyframes bounce{50%{transform:translateY(-5px);opacity:.4}}

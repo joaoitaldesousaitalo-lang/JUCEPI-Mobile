@@ -1,0 +1,34 @@
+.skip{position:fixed;z-index:10000;top:-200px;left:12px;padding:14px;background:var(--paper);color:var(--blue)}
+.skip:focus{top:10px}
+body:not(.contrast,.dark){--muted:#526580}
+:focus-visible{outline:3px solid #0056a6;outline-offset:2px;box-shadow:0 0 0 6px white}
+.contrast :focus-visible,.dark :focus-visible,header :focus-visible{outline-color:#ffdf65;box-shadow:0 0 0 6px #002853}
+:where(button,a,input,summary,select){scroll-margin-block:14px calc(var(--nav) + 20px)}
+.a11y-links :is(a,.row,.btn,[data-help],[data-go],.service){text-decoration:underline;text-underline-offset:.16em}
+.a11y-leading :is(p,li,button,summary,h1,h2,h3,span,small,.speech){line-height:1.75!important}
+.a11y-letters :is(main,dialog,header) *{letter-spacing:.08em!important}
+.a11y-touch :is(button,summary,input,select,a.btn){min-height:52px!important;min-width:min(48px,100%)}
+.no-reader .listen{display:none}
+.listen{margin:4px 0}
+.voice-panel,.stamp{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.voice-panel{flex:1 0 100%;padding:12px;border-radius:12px;background:var(--paper);border:1px solid var(--line);margin:8px 0;font-size:.88rem;color:var(--text)}
+.voice-panel p{width:100%;margin:0}
+.voice-panel button{color:var(--blue)}
+.voice-panel select{padding:6px}
+#chat .stamp .voice-panel button{font-size:.85rem}
+.contrast :is(.listen,.support button,.user-card button,.setting i){border:1px solid white}
+.contrast .setting[aria-checked=true] i:before{background:black}
+.contrast .setting[aria-checked=false] i{background:#444}
+.contrast .setting[aria-checked=false] i:before{background:white}
+.brand{white-space:normal;min-width:0}
+#head>div,.user-fields>*,.bubble{min-width:0}
+dialog textarea{max-width:100%}
+@media(max-width:520px){
+ .top{flex-wrap:wrap}
+ .brand{flex-wrap:wrap;flex:1}
+ #actions{flex:none}
+ .user-fields{flex-wrap:wrap}
+ .support .user-fields>*{width:100%;flex-basis:100%}
+ .a11y-touch nav button{gap:1px}
+}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{transition:none!important;animation:none!important;scroll-behavior:auto!important}}

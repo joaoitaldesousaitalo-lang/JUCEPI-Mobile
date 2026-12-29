@@ -1,0 +1,32 @@
+.care-shortcuts{margin-bottom:24px;grid-template-columns:repeat(4,minmax(0,1fr))}
+.care-shortcuts button{font-size:.88rem;color:var(--navy)}
+.care-shortcuts svg{color:var(--blue)}
+.care-shortcuts button:hover{border-color:var(--blue)}
+@media(max-width:650px){.care-shortcuts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.support :is(.user-card,.row,summary),.more-menu .row{scroll-margin:18px}
+.support .user-grid,.more-menu{grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr));align-items:stretch}
+.support .user-grid article{display:flex;flex-direction:column;align-items:flex-start}
+.support article>.user-actions,.support article>.row,.support article>.btn{margin-top:auto}
+.support article>strong{margin:6px 0 18px;max-width:100%}
+.support :is(small,.note,#faq-count,#unit-count){color:var(--muted);font-size:.86rem}
+.support .contact i,.support article>svg{display:grid;place-items:center;color:var(--blue);background:var(--light);border-radius:14px;width:46px;height:46px}
+.support article>svg{padding:10px}
+.support .user-actions button:not(.btn),.support section>button[data-help]:not(.btn,.row),.listen{color:var(--blue);font-size:.86rem;background:var(--light);border-radius:11px;padding:9px 12px}
+.support a.btn,#chat a.btn{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
+.support .u-head{width:100%;flex-wrap:nowrap}
+.unit .u-head button{min-width:44px;color:var(--blue);border:1px solid var(--line);border-radius:50%}
+.unit [aria-pressed=true] svg{fill:currentColor}
+.help-links{display:grid;gap:10px;margin:18px 0;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr))}
+.help-links .row{margin:0}
+.more-menu .row{border:0;border-top:1px solid var(--line);box-shadow:none;border-radius:0;margin:0;padding:15px 0;font-size:.94rem}
+.support summary{font-weight:650;color:var(--navy)}
+.support summary small{display:block;margin:0 0 6px;font-weight:500}
+.support summary::marker{color:var(--blue)}
+#answers details{margin:12px 0}
+#answers details[open]{border-color:var(--blue)}
+#answers summary{list-style:none;position:relative;padding-right:28px}
+#answers summary:after{content:"+";position:absolute;right:0;top:0;font-size:1.35rem;color:var(--blue)}
+#answers [open] summary:after{content:"−"}
+.support .row:hover,.more-menu .row:hover,.support .user-actions button:not(.btn):hover{box-shadow:inset 0 0 0 2px var(--blue)}
+.support button,.support input,.support select{max-width:100%}
+#unit-filters [aria-pressed=true]{background:#0056a6;color:white;text-decoration:underline;text-underline-offset:4px}

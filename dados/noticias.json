@@ -1,0 +1,61 @@
+[
+  {
+    "id": "reajuste-2027",
+    "titulo": "Jucepi aprova reajuste na tabela de serviços para 2027",
+    "resumo": "O Colégio de Vogais aprovou um reajuste de 4,82% nos preços públicos da Junta, com base no IPCA acumulado em 12 meses. A publicação informa que a nova tabela entra em vigor em 1º de janeiro de 2027.",
+    "categoria": "Institucional",
+    "dataPublicacao": "2026-12-18",
+    "imagem": "assets/imagens/noticias/reajuste-2027.svg",
+    "textoAlternativo": "Tabela de preços e calculadora sobre fundo azul",
+    "creditoImagem": "Ilustração original provisória · JUCEPI Mobile",
+    "fonte": "JUCEPI",
+    "urlOficial": "https://portal.pi.gov.br/jucepi/2026/12/18/jucepi-aprova-reajuste-na-tabela-de-servicos-para-2027/",
+    "palavrasChave": [
+      "valores",
+      "preços",
+      "taxas",
+      "tarifas",
+      "IPCA"
+    ],
+    "destaque": true,
+    "ativo": true
+  },
+  {
+    "id": "enaj-2026",
+    "titulo": "ENAJ 2026: Piauí participa do maior evento de registro empresarial do Brasil",
+    "resumo": "A delegação do Piauí participou do 43º Encontro Nacional das Juntas Comerciais, em Goiânia. A programação abordou a transformação digital e a integração de sistemas. Na abertura, Isabel Fonteles recebeu a homenagem “Mulheres que Inspiram”.",
+    "categoria": "Eventos",
+    "dataPublicacao": "2026-12-03",
+    "imagem": "assets/imagens/noticias/enaj-2026.svg",
+    "textoAlternativo": "Tribuna com dois microfones diante de um painel do ENAJ",
+    "creditoImagem": "Ilustração original provisória · JUCEPI Mobile",
+    "fonte": "JUCEPI",
+    "urlOficial": "https://portal.pi.gov.br/jucepi/2026/12/03/enaj-2026-piaui-participa-do-maior-evento-de-registro-empresarial-do-brasil/",
+    "palavrasChave": [
+      "encontro",
+      "registro empresarial",
+      "Goiânia"
+    ],
+    "destaque": false,
+    "ativo": true
+  },
+  {
+    "id": "supermercados-2026",
+    "titulo": "Dia do Supermercado: Piauí registra abertura de 902 empresas entre janeiro e outubro",
+    "resumo": "De janeiro a outubro de 2026, o Piauí registrou 902 novos negócios no varejo de alimentos, alta de 5,1% sobre o mesmo período de 2025. Do total, 693 foram abertos fora de Teresina.",
+    "categoria": "Economia",
+    "dataPublicacao": "2026-11-12",
+    "imagem": "assets/imagens/noticias/supermercados-2026.svg",
+    "textoAlternativo": "Cesta de compras com produtos de supermercado",
+    "creditoImagem": "Ilustração original provisória · JUCEPI Mobile",
+    "fonte": "JUCEPI",
+    "urlOficial": "https://portal.pi.gov.br/jucepi/2026/11/12/dia-do-supermercado-piaui-registra-abertura-de-902-empresas-entre-janeiro-e-outubro/",
+    "palavrasChave": [
+      "supermercados",
+      "comércio",
+      "varejo"
+    ],
+    "destaque": false,
+    "ativo": true
+  }
+]

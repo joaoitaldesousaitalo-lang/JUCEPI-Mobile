@@ -1,0 +1,35 @@
+[
+  {
+    "id": "tour-08",
+    "categoria": "Sistema",
+    "titulo": "Personalize sua página inicial",
+    "descricao": "Escolha as seções e organize até seis atalhos neste dispositivo.",
+    "data": "2026-12-28",
+    "tipo": "Informativo",
+    "prioridade": 1,
+    "destino": "layout",
+    "demonstrativo": true
+  },
+  {
+    "id": "catalogo-08",
+    "categoria": "Serviços",
+    "titulo": "Guarde os serviços que mais utiliza",
+    "descricao": "Use a estrela para incluir serviços na sua lista de favoritos.",
+    "data": "2026-12-28",
+    "tipo": "Atualização",
+    "prioridade": 1,
+    "destino": "services",
+    "demonstrativo": true
+  },
+  {
+    "id": "mapa-08",
+    "categoria": "Indicadores",
+    "titulo": "Explore a comparação municipal",
+    "descricao": "Compare de dois a quatro municípios com dados empresariais demonstrativos.",
+    "data": "2026-12-28",
+    "tipo": "Informativo",
+    "prioridade": 1,
+    "destino": "dashboard",
+    "demonstrativo": true
+  }
+]

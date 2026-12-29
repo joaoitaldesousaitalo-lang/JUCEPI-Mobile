@@ -1,0 +1,90 @@
+[
+  {
+    "id": "faq-0",
+    "categoria": "Abertura de empresas",
+    "pergunta": "Onde começo o registro da empresa?",
+    "resposta": "Consulte o portal Gov.PI Empresas para iniciar o registro pela internet. Confira a orientação da Junta para o seu tipo de empresa.",
+    "servico": 0,
+    "juci": "abrir"
+  },
+  {
+    "id": "faq-1",
+    "categoria": "Alteração empresarial",
+    "pergunta": "Quero alterar o endereço da empresa. Onde consulto as orientações?",
+    "resposta": "Na página de abertura, alteração e baixa, consulte a opção de alteração empresarial.",
+    "servico": 1,
+    "juci": "alterar"
+  },
+  {
+    "id": "faq-2",
+    "categoria": "Baixa empresarial",
+    "pergunta": "Onde encontro informações sobre encerramento?",
+    "resposta": "Consulte a seção de baixa empresarial na página da Junta. Para dúvidas sobre seu caso, fale com o atendimento.",
+    "servico": 2,
+    "juci": "baixar"
+  },
+  {
+    "id": "faq-3",
+    "categoria": "Certidões",
+    "pergunta": "Qual certidão traz um resumo do registro?",
+    "resposta": "A certidão simplificada apresenta um breve relato. A página de certidões também explica a específica e a de inteiro teor.",
+    "servico": 3,
+    "juci": "simples"
+  },
+  {
+    "id": "faq-4",
+    "categoria": "Taxas",
+    "pergunta": "Onde vejo os preços dos serviços?",
+    "resposta": "Abra a tabela de preços publicada pela Junta e procure o serviço desejado.",
+    "servico": 5,
+    "juci": "taxas"
+  },
+  {
+    "id": "faq-5",
+    "categoria": "Protocolos",
+    "pergunta": "Como acompanho o andamento de um processo?",
+    "resposta": "Use a consulta de protocolo no Gov.PI Empresas. Não envie o número pelo chat.",
+    "servico": 4,
+    "juci": "protocolo"
+  },
+  {
+    "id": "faq-6",
+    "categoria": "Serviços digitais",
+    "pergunta": "Onde encontro os manuais da JUCEPI?",
+    "resposta": "A página de manuais reúne orientações organizadas por serviço.",
+    "servico": 11,
+    "juci": "manuais"
+  },
+  {
+    "id": "faq-7",
+    "categoria": "Atendimento",
+    "pergunta": "Qual o horário habitual da sede?",
+    "resposta": "{horario}",
+    "servico": 7,
+    "juci": "horario"
+  },
+  {
+    "id": "faq-8",
+    "categoria": "Atendimento",
+    "pergunta": "Como chegar à sede?",
+    "resposta": "{endereco}",
+    "servico": 7,
+    "juci": "local"
+  },
+  {
+    "id": "faq-9",
+    "categoria": "Aplicativo",
+    "pergunta": "Como salvar um serviço?",
+    "resposta": "Abra o serviço e marque a estrela. Consulte a lista na aba Favoritos.",
+    "servico": null,
+    "juci": "favoritos"
+  },
+  {
+    "id": "faq-10",
+    "categoria": "Aplicativo",
+    "pergunta": "Como aumentar o tamanho das letras?",
+    "resposta": "Em Mais, selecione Acessibilidade e use A+ para aumentar o texto.",
+    "servico": null,
+    "juci": "acessibilidade"
+  }
+]

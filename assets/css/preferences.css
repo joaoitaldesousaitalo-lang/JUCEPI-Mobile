@@ -1,0 +1,68 @@
+.user-card,.notice{padding:18px;background:var(--paper);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);min-width:0}
+.settings-grid,.edit-layout,.user-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:15px;margin:16px 0;align-items:start}
+.settings-grid h2,.edit-layout h2,.user-card h3{color:var(--navy)}
+.user-card h2{font-size:1.15rem}
+.user-card p,.notice p{font-size:.89rem;line-height:1.55;margin-bottom:12px}
+.user-card h3{margin:14px 0 8px}
+.setting,.arrange,.arrange label,.u-head,.user-actions,.moves,.u-head>span{display:flex;align-items:center;gap:8px}
+.u-head,.setting,.arrange{justify-content:space-between}
+.u-head,.user-actions{flex-wrap:wrap}
+[data-user]:not(.btn):not(.row){color:var(--blue);font-size:.86rem}
+[data-user] svg{width:19px;height:19px}
+button.setting:not(.btn){width:100%;text-align:left;padding:15px 0;border-top:1px solid var(--line);color:var(--text);font-weight:540}
+.setting svg,.u-head>span{color:var(--blue)}
+.setting i{background:var(--muted);width:43px;height:25px;border-radius:15px;padding:3px;flex:none}
+.setting i:before{content:"";display:block;width:19px;height:19px;background:var(--paper);border-radius:50%;transition:transform .18s}
+.setting[aria-checked=true] i{background:var(--blue)}
+.setting[aria-checked=true] i:before{transform:translateX(18px)}
+.settings-grid .u-head button,.moves button{background:var(--light);border-radius:12px;min-width:44px}
+.moves{gap:5px}
+.moves button:disabled{opacity:.45}
+.arrange{border-top:1px solid var(--line);padding:8px 0;font-size:.87rem}
+.arrange[draggable=true]{cursor:grab}
+.arrange label{min-height:44px;flex:1;cursor:pointer}
+.arrange input{flex:none;accent-color:var(--blue);width:20px;height:20px}
+.preview p{margin:7px 0;padding:12px;border-radius:12px;background:var(--light);color:var(--navy);font-weight:600}
+.quick{display:grid;gap:9px;grid-template-columns:repeat(auto-fit,minmax(min(100%,125px),1fr))}
+.quick button{background:var(--paper);border:1px solid var(--line);border-radius:15px;flex-direction:column;padding:14px 5px}
+.quick svg{width:26px;height:26px}
+main>section,main>.my-shortcuts{margin-bottom:18px}
+main>.juci{flex-direction:row;text-align:left;justify-content:center}
+main>.juci img{max-height:132px}
+.my-shortcuts .headline{margin-bottom:6px}
+.my-shortcuts h2{font-size:1.16rem}
+.danger{color:var(--alert)}
+#storage-warning{padding:12px;text-align:center;background:var(--light);color:var(--navy)}
+#toast{bottom:calc(var(--nav) + 16px);pointer-events:auto;max-width:calc(100% - 92px);font-size:.89rem;border-radius:16px}
+#toast button{color:inherit;text-decoration:underline;margin-left:6px}
+body:has(#toast:not(:empty)) #hello{display:none}
+#pi .kpis article button{padding:4px;min-width:36px}
+@media(max-width:650px){#toast{left:12px;transform:none}.user-card,.notice{padding:14px}}
+@media(min-width:760px){
+.settings-grid,.edit-layout{grid-template-columns:repeat(2,minmax(0,1fr))}
+.settings-grid #set-notifications{grid-row:span 2}
+.edit-layout>section:last-child{position:sticky;top:16px}
+.user-card{padding:22px}
+}
+@media(prefers-reduced-motion:no-preference){#toast:not(:empty),.user-card,.notice{animation:appear .18s ease-out}}
+@keyframes appear{from{opacity:.1}}
+.reduce *,.reduce *:before,.reduce *:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+@media(max-width:1260px){
+ .personal-view nav{padding-right:60px}
+ .personal-view .float{bottom:calc(env(safe-area-inset-bottom) + 11px);right:5px}
+ .personal-view #toast{left:50%;transform:translateX(-50%);max-width:92%}
+}
+@media(max-width:420px){
+ .personal-view nav button{font-size:min(.73rem,2.8vw)}
+}
+#pi .kpis article button{min-width:42px}
+.settings-grid #set-notifications{scroll-margin-top:14px}
+.user-card .setting[role=switch][aria-checked=true] i:after{content:"";display:block}
+.reduce #splash{opacity:1}
+.grip{display:grid;place-items:center;min-width:24px;height:44px;touch-action:none;cursor:grab;color:var(--muted)}
+.grip svg{transform:rotate(90deg);pointer-events:none}
+.arrange.moving{opacity:.55}
+.arrange.drop{box-shadow:inset 0 3px var(--blue)}
+@media(max-width:440px){.arrange{gap:4px}.arrange label{font-size:.8rem}.moves button{min-width:42px}}
+
+

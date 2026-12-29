@@ -1,0 +1,14 @@
+.user-tabs button[data-user][aria-pressed=true]{background:var(--blue);color:var(--paper)}
+.user-fields{display:grid;gap:10px;margin-block:12px}
+.user-fields input,.user-fields select{color:var(--text);background:var(--paper);width:100%;min-width:0;height:52px;border:1px solid var(--line);padding:0 14px;border-radius:14px;margin:0}
+.user-fields input::placeholder{color:var(--muted)}
+.user-grid .u-head>span{font-size:.8rem;font-weight:650}
+.u-head [aria-pressed=true]{border-radius:14px;background:var(--light)}
+.user-grid>.user-card{display:flex;flex-direction:column;height:100%}
+.user-grid .user-actions{margin-top:auto;padding-top:12px}
+.user-actions .moves{margin-left:auto}
+.user-grid .empty{grid-column:1/-1}
+.city-values{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;font-size:.8rem;background:var(--light);padding:12px;border-radius:14px}
+.city-values b{display:block;color:var(--navy);font-size:1rem}
+@media(min-width:660px){.user-fields{grid-template-columns:minmax(0,1fr) 235px}.user-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:1040px){.user-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}

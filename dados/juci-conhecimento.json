@@ -1,0 +1,1109 @@
+[
+  {
+    "id": "oi",
+    "category": "Conversa",
+    "label": "Saudação",
+    "keywords": [
+      "oi",
+      "olá",
+      "bom dia",
+      "boa tarde",
+      "boa noite",
+      "opa",
+      "tudo bem"
+    ],
+    "questions": [
+      "Olá, tudo bem?",
+      "Bom dia"
+    ],
+    "answer": "Olá! Que bom receber você. Como posso ajudar?",
+    "related": [
+      "abrir",
+      "servicos",
+      "ajuda"
+    ],
+    "service": null,
+    "source": null
+  },
+  {
+    "id": "tchau",
+    "category": "Conversa",
+    "label": "Despedida",
+    "keywords": [
+      "tchau",
+      "até logo",
+      "adeus",
+      "até mais",
+      "encerrar conversa"
+    ],
+    "questions": [
+      "Até a próxima",
+      "Tchau Juci"
+    ],
+    "answer": "Até logo! Quando precisar, é só voltar à Juci.",
+    "related": [
+      "oi"
+    ],
+    "service": null,
+    "source": null
+  },
+  {
+    "id": "obrigado",
+    "category": "Conversa",
+    "label": "Agradecimento",
+    "keywords": [
+      "obrigado",
+      "obrigada",
+      "agradeço",
+      "valeu",
+      "grato"
+    ],
+    "questions": [
+      "Muito obrigado",
+      "Valeu pela ajuda"
+    ],
+    "answer": "Por nada! Fico feliz em ajudar. Posso orientar você em mais alguma coisa?",
+    "related": [
+      "servicos",
+      "ajuda"
+    ],
+    "service": null,
+    "source": null
+  },
+  {
+    "id": "abrir",
+    "category": "Empresas",
+    "label": "Abrir empresa",
+    "keywords": [
+      "abrir empresa",
+      "registrar negócio",
+      "começar empresa",
+      "abrir cnpj",
+      "abertura",
+      "abrir negócio",
+      "criar empresa",
+      "registrar empresa",
+      "constituir empresa",
+      "iniciar negócio",
+      "abrir"
+    ],
+    "questions": [
+      "Como registrar meu negócio?",
+      "Como começar uma empresa?"
+    ],
+    "answer": "Para começar, consulte as orientações de abertura da Junta e identifique a opção adequada ao seu negócio.",
+    "related": [
+      "viabilidade",
+      "taxas",
+      "manuais"
+    ],
+    "service": 0,
+    "source": "servicos.json#0"
+  },
+  {
+    "id": "alterar",
+    "category": "Empresas",
+    "label": "Alterar empresa",
+    "keywords": [
+      "alterar empresa",
+      "alteração",
+      "alterar endereço empresarial",
+      "mudar endereço",
+      "alterar",
+      "modificar empresa",
+      "trocar sócios"
+    ],
+    "questions": [
+      "Quero alterar meu endereço empresarial",
+      "Como mudar o endereço da empresa?"
+    ],
+    "answer": "Para mudar dados como endereço ou quadro societário, consulte a seção de alteração empresarial.",
+    "related": [
+      "taxas",
+      "manuais"
+    ],
+    "service": 1,
+    "source": "servicos.json#1"
+  },
+  {
+    "id": "baixar",
+    "category": "Empresas",
+    "label": "Baixar empresa",
+    "keywords": [
+      "fechar empresa",
+      "encerrar empresa",
+      "dar baixa",
+      "baixar empresa",
+      "baixa",
+      "encerramento",
+      "fechar"
+    ],
+    "questions": [
+      "Como encerrar uma empresa?",
+      "Preciso dar baixa"
+    ],
+    "answer": "Para encerrar a empresa, procure a opção de baixa nas orientações da JUCEPI.",
+    "related": [
+      "taxas",
+      "manuais"
+    ],
+    "service": 2,
+    "source": "servicos.json#2"
+  },
+  {
+    "id": "viabilidade",
+    "category": "Empresas",
+    "label": "Consulta de viabilidade",
+    "keywords": [
+      "viabilidade",
+      "consulta prévia",
+      "local viável"
+    ],
+    "questions": [
+      "Como fazer a consulta prévia?",
+      "Quero verificar viabilidade"
+    ],
+    "answer": "Procure a consulta prévia no portal da Junta. O cartão leva à orientação geral, pois ainda não há um link específico confirmado aqui.",
+    "related": [
+      "nome",
+      "abrir"
+    ],
+    "service": 8,
+    "source": "servicos.json#8"
+  },
+  {
+    "id": "protocolo",
+    "category": "Consultas",
+    "label": "Consultar protocolo",
+    "keywords": [
+      "protocolo",
+      "andamento",
+      "acompanhar processo",
+      "status processo",
+      "minha solicitação"
+    ],
+    "questions": [
+      "Quero consultar meu protocolo",
+      "Como acompanhar meu processo?"
+    ],
+    "answer": "Consulte o andamento no Gov.PI Empresas. Use o campo de protocolo somente no site oficial. Não consigo consultar processos por aqui.",
+    "related": [
+      "acesso",
+      "contato"
+    ],
+    "service": 4,
+    "source": "servicos.json#4"
+  },
+  {
+    "id": "simples",
+    "category": "Certidões",
+    "label": "Certidão simplificada",
+    "keywords": [
+      "simplificada",
+      "breve relato",
+      "ficha resumo"
+    ],
+    "questions": [
+      "Preciso de uma certidão simplificada",
+      "Como pedir a simplificada?"
+    ],
+    "answer": "A simplificada traz um resumo do registro empresarial. Confira a modalidade na página de certidões.",
+    "related": [
+      "especifica",
+      "teor",
+      "taxas"
+    ],
+    "service": 3,
+    "source": "servicos.json#3"
+  },
+  {
+    "id": "especifica",
+    "category": "Certidões",
+    "label": "Certidão específica",
+    "keywords": [
+      "específica",
+      "informação específica",
+      "certidão específica"
+    ],
+    "questions": [
+      "Quero uma certidão específica",
+      "Como obter a específica?"
+    ],
+    "answer": "Use esta modalidade para consultar informações específicas do registro. Veja as opções na página oficial.",
+    "related": [
+      "simples",
+      "teor",
+      "taxas"
+    ],
+    "service": 9,
+    "source": "servicos.json#9"
+  },
+  {
+    "id": "teor",
+    "category": "Certidões",
+    "label": "Certidão de inteiro teor",
+    "keywords": [
+      "inteiro teor",
+      "cópia contrato",
+      "cópia documento registrado"
+    ],
+    "questions": [
+      "Preciso da cópia do contrato",
+      "Como emitir o inteiro teor?"
+    ],
+    "answer": "A certidão de inteiro teor reproduz o documento arquivado. Consulte a seção correspondente no portal.",
+    "related": [
+      "simples",
+      "especifica",
+      "taxas"
+    ],
+    "service": 10,
+    "source": "servicos.json#10"
+  },
+  {
+    "id": "taxas",
+    "category": "Consultas",
+    "label": "Consultar taxas",
+    "keywords": [
+      "quanto custa",
+      "valores",
+      "valor",
+      "preços",
+      "tabela preços",
+      "taxas",
+      "preço",
+      "taxa",
+      "custo",
+      "quanto pago",
+      "quanto custa abrir empresa"
+    ],
+    "questions": [
+      "Quanto custa?",
+      "Quais são os valores?"
+    ],
+    "answer": "Os valores variam conforme o serviço. Consulte a tabela oficial e procure a operação desejada.",
+    "related": [
+      "abrir",
+      "alterar",
+      "baixar"
+    ],
+    "service": 5,
+    "source": "servicos.json#5"
+  },
+  {
+    "id": "atendimento",
+    "category": "Atendimento",
+    "label": "Atendimento",
+    "keywords": [
+      "atendimento presencial",
+      "atendimento",
+      "agendamento",
+      "agendar",
+      "presencial"
+    ],
+    "questions": [
+      "Como agendar atendimento?",
+      "Atendimento presencial"
+    ],
+    "answer": "Consulte as unidades e as orientações de atendimento antes de planejar sua visita.",
+    "related": [
+      "horario",
+      "local",
+      "humano"
+    ],
+    "service": 7,
+    "source": "servicos.json#7"
+  },
+  {
+    "id": "horario",
+    "category": "Atendimento",
+    "label": "Horário de atendimento",
+    "keywords": [
+      "horário",
+      "que horas",
+      "quando abre",
+      "expediente",
+      "quando fecha"
+    ],
+    "questions": [
+      "Qual o horário de atendimento?",
+      "Que horas abre?",
+      "A Junta está aberta agora?"
+    ],
+    "answer": "Confira o horário publicado para a unidade que você deseja visitar.",
+    "related": [
+      "local",
+      "contato"
+    ],
+    "service": 7,
+    "source": "servicos.json#7"
+  },
+  {
+    "id": "local",
+    "category": "Atendimento",
+    "label": "Localização",
+    "keywords": [
+      "onde fica",
+      "localização",
+      "endereço junta",
+      "como chegar",
+      "endereço",
+      "onde é a junta"
+    ],
+    "questions": [
+      "Onde fica a Junta Comercial?",
+      "Como chegar à JUCEPI?",
+      "Existe atendimento em Picos?",
+      "Existe uma unidade em Parnaíba?",
+      "Como chegar na sede?"
+    ],
+    "answer": "A página de atendimento reúne os endereços das unidades. Confira qual fica mais perto de você.",
+    "related": [
+      "horario",
+      "atendimento"
+    ],
+    "service": 7,
+    "source": "servicos.json#7"
+  },
+  {
+    "id": "contato",
+    "category": "Atendimento",
+    "label": "Canais de atendimento",
+    "keywords": [
+      "contatos",
+      "contato",
+      "telefone",
+      "email",
+      "e mail",
+      "whatsapp",
+      "canais de atendimento",
+      "fale conosco"
+    ],
+    "questions": [
+      "Qual o telefone da Junta?",
+      "Quais são os contatos oficiais?",
+      "Qual o e-mail da Junta?",
+      "Quero falar com o suporte."
+    ],
+    "answer": "Em Mais, abra Telefones e contatos para consultar os canais da Junta.",
+    "related": [
+      "humano",
+      "local",
+      "ouvidoria"
+    ],
+    "service": 13,
+    "source": "servicos.json#13"
+  },
+  {
+    "id": "manuais",
+    "category": "Informações",
+    "label": "Manuais",
+    "keywords": [
+      "manual",
+      "manuais",
+      "tutorial",
+      "passo a passo",
+      "guias"
+    ],
+    "questions": [
+      "Onde encontro os manuais?",
+      "Tem um tutorial?"
+    ],
+    "answer": "Escolha o guia correspondente à sua solicitação na página de manuais.",
+    "related": [
+      "perguntas",
+      "servicos"
+    ],
+    "service": 11,
+    "source": "servicos.json#11"
+  },
+  {
+    "id": "perguntas",
+    "category": "Informações",
+    "label": "Perguntas frequentes",
+    "keywords": [
+      "faq",
+      "perguntas frequentes",
+      "dúvidas frequentes"
+    ],
+    "questions": [
+      "Quais são as dúvidas frequentes?",
+      "Onde está o FAQ?"
+    ],
+    "answer": "Na página de perguntas frequentes, procure o assunto da sua dúvida.",
+    "related": [
+      "manuais",
+      "contato"
+    ],
+    "service": 12,
+    "source": "servicos.json#12"
+  },
+  {
+    "id": "mei",
+    "category": "Empresas",
+    "label": "MEI",
+    "keywords": [
+      "mei",
+      "microempreendedor individual",
+      "atualização cadastral mei",
+      "alterar mei"
+    ],
+    "questions": [
+      "Sou microempreendedor individual",
+      "Como atualizar meu MEI?"
+    ],
+    "answer": "A JUCEPI publica orientações para atualização cadastral de MEI. Para outro assunto sobre MEI, confirme o canal com a Junta.",
+    "related": [
+      "contato",
+      "manuais"
+    ],
+    "service": 15,
+    "source": "servicos.json#15"
+  },
+  {
+    "id": "natureza",
+    "category": "Empresas",
+    "label": "Natureza jurídica",
+    "keywords": [
+      "natureza jurídica",
+      "tipo jurídico",
+      "transformação",
+      "ltda",
+      "sociedade limitada"
+    ],
+    "questions": [
+      "Como mudar a natureza jurídica?",
+      "O que é uma LTDA?"
+    ],
+    "answer": "No menu Serviços do portal, consulte Transformação e alteração de natureza jurídica. Para avaliar seu caso, busque orientação profissional.",
+    "related": [
+      "alterar",
+      "legislacao"
+    ],
+    "service": 13,
+    "source": "servicos.json#13"
+  },
+  {
+    "id": "nome",
+    "category": "Empresas",
+    "label": "Nome empresarial",
+    "keywords": [
+      "nome empresarial",
+      "razão social",
+      "nome empresa",
+      "nome fantasia"
+    ],
+    "questions": [
+      "Posso escolher o nome empresarial?",
+      "Como verificar a razão social?"
+    ],
+    "answer": "Para dúvidas sobre o nome da empresa, consulte as orientações de viabilidade ou confirme com a Junta.",
+    "related": [
+      "viabilidade",
+      "contato"
+    ],
+    "service": 8,
+    "source": "servicos.json#8"
+  },
+  {
+    "id": "livros",
+    "category": "Documentos",
+    "label": "Autenticação de livros",
+    "keywords": [
+      "livros",
+      "livro digital",
+      "autenticar livro",
+      "escrituração"
+    ],
+    "questions": [
+      "Como autenticar livros?",
+      "Preciso de livro digital"
+    ],
+    "answer": "A página de autenticação reúne as orientações sobre livros empresariais.",
+    "related": [
+      "manuais",
+      "taxas"
+    ],
+    "service": 14,
+    "source": "servicos.json#14"
+  },
+  {
+    "id": "assinatura",
+    "category": "Documentos",
+    "label": "Assinatura digital",
+    "keywords": [
+      "assinatura digital",
+      "assinar documento",
+      "certificado digital",
+      "assinatura eletrônica"
+    ],
+    "questions": [
+      "Como assinar um documento?",
+      "Como fazer assinatura digital?"
+    ],
+    "answer": "Verifique no manual do serviço quais opções de assinatura são aceitas. Não envie certificados ou senhas aqui.",
+    "related": [
+      "manuais",
+      "acesso"
+    ],
+    "service": 11,
+    "source": "servicos.json#11"
+  },
+  {
+    "id": "documentos",
+    "category": "Documentos",
+    "label": "Documentos empresariais",
+    "keywords": [
+      "documentos",
+      "documentação",
+      "papéis necessários",
+      "documento empresarial"
+    ],
+    "questions": [
+      "Quais documentos preciso?",
+      "Que documentação apresentar?"
+    ],
+    "answer": "A documentação depende do pedido. Para conhecer as exigências, consulte o manual do serviço. O cartão reúne arquivos institucionais.",
+    "related": [
+      "manuais",
+      "contato"
+    ],
+    "service": 18,
+    "source": "servicos.json#18"
+  },
+  {
+    "id": "cnae",
+    "category": "Consultas",
+    "label": "Pesquisa CNAE",
+    "keywords": [
+      "cnae",
+      "atividade econômica",
+      "código atividade"
+    ],
+    "questions": [
+      "Como pesquisar um CNAE?",
+      "Qual o código da atividade?"
+    ],
+    "answer": "Pesquise a atividade por descrição ou código na classificação do IBGE.",
+    "related": [
+      "viabilidade",
+      "abrir"
+    ],
+    "service": 16,
+    "source": "servicos.json#16"
+  },
+  {
+    "id": "legislacao",
+    "category": "Informações",
+    "label": "Legislação",
+    "keywords": [
+      "legislação",
+      "leis",
+      "normas",
+      "lei",
+      "regulamento"
+    ],
+    "questions": [
+      "Onde consultar as leis?",
+      "Quais normas se aplicam?"
+    ],
+    "answer": "Consulte as referências normativas publicadas pela Junta. Esta conversa não substitui um parecer jurídico.",
+    "related": [
+      "manuais",
+      "contato"
+    ],
+    "service": 17,
+    "source": "servicos.json#17"
+  },
+  {
+    "id": "ouvidoria",
+    "category": "Atendimento",
+    "label": "Ouvidoria",
+    "keywords": [
+      "ouvidoria",
+      "reclamação",
+      "reclamar",
+      "denúncia",
+      "elogio",
+      "sugestão"
+    ],
+    "questions": [
+      "Quero fazer uma reclamação",
+      "Como enviar uma denúncia?",
+      "Quero acessar a ouvidoria."
+    ],
+    "answer": "Veja como encaminhar uma manifestação à Ouvidoria Setorial. Não registre dados da manifestação no chat.",
+    "related": [
+      "contato",
+      "humano"
+    ],
+    "service": 20,
+    "source": "servicos.json#20"
+  },
+  {
+    "id": "servicos",
+    "category": "Aplicativo",
+    "label": "Serviços digitais",
+    "keywords": [
+      "serviços digitais",
+      "consultar serviços",
+      "serviços",
+      "catálogo",
+      "central"
+    ],
+    "questions": [
+      "Onde vejo os serviços?",
+      "Quero consultar serviços digitais"
+    ],
+    "answer": "Na Central, filtre por categoria ou pesquise pelo nome do serviço. Abra um cartão para ver as orientações.",
+    "related": [
+      "abrir",
+      "protocolo",
+      "certidao"
+    ],
+    "service": null,
+    "source": null
+  },
+  {
+    "id": "painel",
+    "category": "Consultas",
+    "label": "Indicadores empresariais",
+    "keywords": [
+      "indicadores",
+      "painel empresarial",
+      "estatísticas",
+      "piauí em números",
+      "quantas empresas",
+      "ranking municipal",
+      "mapa municipal",
+      "comparar municípios",
+      "saldo empresarial",
+      "empresas abertas",
+      "empresas encerradas"
+    ],
+    "questions": [
+      "Quantas empresas existem?",
+      "Como consultar indicadores?"
+    ],
+    "answer": "Consulte Piauí em Números para explorar a simulação local. Para indicadores oficiais, abra o Painel Empresarial da JUCEPI.",
+    "related": [
+      "portal",
+      "servicos"
+    ],
+    "service": 19,
+    "source": "servicos.json#19"
+  },
+  {
+    "id": "acesso",
+    "category": "Atendimento",
+    "label": "Problemas de acesso",
+    "keywords": [
+      "problemas acesso",
+      "erro",
+      "não consigo entrar",
+      "não consigo acessar",
+      "login",
+      "falha acesso",
+      "site fora ar"
+    ],
+    "questions": [
+      "Estou com problemas de acesso",
+      "Não consigo entrar"
+    ],
+    "answer": "Confira a conexão e tente novamente pelo canal oficial. Se o problema persistir, use Fale Conosco, sem enviar senhas.",
+    "related": [
+      "recuperar",
+      "contato"
+    ],
+    "service": 13,
+    "source": "servicos.json#13"
+  },
+  {
+    "id": "recuperar",
+    "category": "Atendimento",
+    "label": "Recuperar acesso",
+    "keywords": [
+      "esqueci senha",
+      "recuperar acesso",
+      "redefinir senha",
+      "recuperar senha",
+      "senha"
+    ],
+    "questions": [
+      "Esqueci minha senha",
+      "Como recuperar o acesso?"
+    ],
+    "answer": "Procure a opção de recuperação no próprio sistema em que você tentou entrar. A Juci não redefine senhas nem recebe códigos.",
+    "related": [
+      "acesso",
+      "contato"
+    ],
+    "service": 13,
+    "source": "servicos.json#13"
+  },
+  {
+    "id": "portal",
+    "category": "Informações",
+    "label": "Sobre a JUCEPI",
+    "keywords": [
+      "o que é jucepi",
+      "sobre jucepi",
+      "portal institucional",
+      "história junta",
+      "portal jucepi"
+    ],
+    "questions": [
+      "O que é a JUCEPI?",
+      "Quero conhecer a Junta"
+    ],
+    "answer": "A JUCEPI é a Junta Comercial do Estado do Piauí. Conheça a instituição pelo menu Institucional do portal.",
+    "related": [
+      "servicos",
+      "contato"
+    ],
+    "service": 13,
+    "source": "servicos.json#13"
+  },
+  {
+    "id": "humano",
+    "category": "Atendimento",
+    "label": "Atendimento humano",
+    "keywords": [
+      "atendente",
+      "falar atendente",
+      "pessoa real",
+      "atendimento humano",
+      "falar alguém",
+      "humano"
+    ],
+    "questions": [
+      "Como falar com um atendente?",
+      "Quero falar com uma pessoa"
+    ],
+    "answer": "Não faço transferência para atendentes. Para falar com a equipe, consulte Contatos no portal da Junta.",
+    "related": [
+      "contato",
+      "atendimento"
+    ],
+    "service": 13,
+    "source": "servicos.json#13"
+  },
+  {
+    "id": "ajuda",
+    "category": "Aplicativo",
+    "label": "Ajuda com o aplicativo",
+    "keywords": [
+      "ajuda",
+      "como usar aplicativo",
+      "outras dúvidas",
+      "ajude",
+      "menu"
+    ],
+    "questions": [
+      "Preciso de ajuda",
+      "Como usar o app?"
+    ],
+    "answer": "Digite sua dúvida ou escolha um assunto. Em Serviços você encontra o catálogo e em Mais pode ajustar a leitura.",
+    "related": [
+      "servicos",
+      "favoritos",
+      "acessibilidade",
+      "contato"
+    ],
+    "service": null,
+    "source": null
+  },
+  {
+    "id": "instalar",
+    "category": "Aplicativo",
+    "label": "Instalar aplicativo",
+    "keywords": [
+      "instalar aplicativo",
+      "instalar",
+      "baixar aplicativo",
+      "baixar app",
+      "tela inicial",
+      "instalação"
+    ],
+    "questions": [
+      "Como instalar o aplicativo?",
+      "Quero instalar o app"
+    ],
+    "answer": "No menu do navegador, procure Instalar aplicativo ou Adicionar à Tela de Início. No iPhone, procure essa opção em Compartilhar no Safari. A disponibilidade varia por navegador.",
+    "related": [
+      "ajuda",
+      "acessibilidade"
+    ],
+    "service": null,
+    "source": null
+  },
+  {
+    "id": "favoritos",
+    "category": "Aplicativo",
+    "label": "Favoritos",
+    "keywords": [
+      "favoritos",
+      "favoritar",
+      "salvar serviço",
+      "estrela",
+      "favorito"
+    ],
+    "questions": [
+      "Como salvar um serviço?",
+      "Onde ficam meus favoritos?"
+    ],
+    "answer": "Toque na estrela de um serviço para salvá-lo neste navegador. Para remover, toque novamente. Veja a lista em Favoritos.",
+    "related": [
+      "servicos",
+      "ajuda"
+    ],
+    "service": null,
+    "source": null
+  },
+  {
+    "id": "acessibilidade",
+    "category": "Aplicativo",
+    "label": "Acessibilidade",
+    "keywords": [
+      "acessibilidade",
+      "contraste",
+      "modo escuro",
+      "fonte",
+      "letra maior"
+    ],
+    "questions": [
+      "Como aumentar a letra?",
+      "Como ativar o modo escuro?",
+      "Como ativar a leitura em voz alta?"
+    ],
+    "answer": "Em Mais, abra Acessibilidade para ajustar a fonte, o contraste ou o modo escuro.",
+    "related": [
+      "ajuda",
+      "favoritos"
+    ],
+    "service": null,
+    "source": null
+  },
+  {
+    "id": "noticias",
+    "category": "Informações",
+    "label": "Notícias institucionais",
+    "keywords": [
+      "notícias",
+      "novidades",
+      "notícia"
+    ],
+    "questions": [
+      "Quero ler notícias",
+      "Quais são as novidades?"
+    ],
+    "answer": "Veja as notícias disponíveis no aplicativo ou consulte o portal da JUCEPI para conferir atualizações.",
+    "related": [
+      "portal",
+      "painel"
+    ],
+    "service": 13,
+    "source": "servicos.json#13"
+  },
+  {
+    "id": "privacidade",
+    "category": "Aplicativo",
+    "label": "Privacidade",
+    "keywords": [
+      "privacidade",
+      "dados pessoais",
+      "lgpd",
+      "histórico conversa"
+    ],
+    "questions": [
+      "Vocês guardam dados pessoais?",
+      "Como funciona a privacidade?"
+    ],
+    "answer": "A conversa fica na memória desta página. As avaliações são contagens locais. Não envie dados pessoais. A voz pode usar processamento externo pelo navegador.",
+    "related": [
+      "ajuda",
+      "identidade"
+    ],
+    "service": null,
+    "source": null
+  },
+  {
+    "id": "identidade",
+    "category": "Conversa",
+    "label": "Quem é a Juci?",
+    "keywords": [
+      "seu nome",
+      "quem é você",
+      "quem é juci",
+      "como se chama",
+      "juci"
+    ],
+    "questions": [
+      "Qual é o seu nome?",
+      "Quem é você?"
+    ],
+    "answer": "Sou a Juci, assistente virtual demonstrativa da JUCEPI. Uso respostas locais para ajudar você a encontrar serviços.",
+    "related": [
+      "ajuda",
+      "servicos"
+    ],
+    "service": null,
+    "source": null
+  },
+  {
+    "id": "certidao",
+    "category": "Certidões",
+    "label": "Emitir certidão",
+    "keywords": [
+      "certidão",
+      "certidões",
+      "emitir certidão",
+      "solicitar certidão"
+    ],
+    "questions": [
+      "Preciso de uma certidão",
+      "Quero emitir certidões"
+    ],
+    "answer": "Qual certidão você procura? Escolha uma modalidade para conhecer a diferença.",
+    "related": [
+      "simples",
+      "especifica",
+      "teor"
+    ],
+    "service": null,
+    "source": null
+  },
+  {
+    "id": "avisos",
+    "label": "Minhas notificações",
+    "category": "Aplicativo",
+    "keywords": [
+      "Minhas notificações"
+    ],
+    "questions": [
+      "Quero ver minhas notificações.",
+      "Ver avisos locais"
+    ],
+    "answer": "Abra a central para consultar mensagens e organizar as leituras deste dispositivo.",
+    "related": [
+      "ajuda"
+    ],
+    "service": null,
+    "source": null,
+    "route": "route:3"
+  },
+  {
+    "id": "ativarAvisos",
+    "label": "Ativar notificações",
+    "category": "Aplicativo",
+    "keywords": [
+      "Ativar notificações"
+    ],
+    "questions": [
+      "Como ativar notificações?",
+      "Posso receber avisos neste dispositivo?"
+    ],
+    "answer": "Em Configurações, escolha Ativar notificações do dispositivo. Confirme apenas se quiser receber avisos locais.",
+    "related": [
+      "ajuda"
+    ],
+    "service": null,
+    "source": null,
+    "route": "route:9:notifications"
+  },
+  {
+    "id": "personalizar",
+    "label": "Personalizar início",
+    "category": "Aplicativo",
+    "keywords": [
+      "Personalizar início"
+    ],
+    "questions": [
+      "Quero personalizar a página inicial.",
+      "Como reorganizar meu início?"
+    ],
+    "answer": "Use as caixas para mostrar seções e as setas para mudar a ordem.",
+    "related": [
+      "ajuda"
+    ],
+    "service": null,
+    "source": null,
+    "route": "route:11"
+  },
+  {
+    "id": "historico",
+    "label": "Meu histórico",
+    "category": "Aplicativo",
+    "keywords": [
+      "Meu histórico"
+    ],
+    "questions": [
+      "Como apagar meu histórico?",
+      "Ver acessados recentemente"
+    ],
+    "answer": "Abra o histórico, escolha Limpar histórico e confirme a remoção.",
+    "related": [
+      "ajuda"
+    ],
+    "service": null,
+    "source": null,
+    "route": "route:13"
+  },
+  {
+    "id": "municipiosSalvos",
+    "label": "Municípios favoritos",
+    "category": "Aplicativo",
+    "keywords": [
+      "Municípios favoritos"
+    ],
+    "questions": [
+      "Quais municípios salvei?",
+      "Quero ver as cidades salvas"
+    ],
+    "answer": "Abra a lista dos municípios que você marcou com a estrela.",
+    "related": [
+      "ajuda"
+    ],
+    "service": null,
+    "source": null,
+    "route": "tab:m"
+  },
+  {
+    "id": "preferencias",
+    "label": "Configurações",
+    "category": "Aplicativo",
+    "keywords": [
+      "Configurações"
+    ],
+    "questions": [
+      "Quero acessar as configurações.",
+      "Onde estão as preferências?"
+    ],
+    "answer": "Personalize o tema, o texto e as notificações no seu dispositivo.",
+    "related": [
+      "ajuda"
+    ],
+    "service": null,
+    "source": null,
+    "route": "route:9"
+  },
+  {
+    "id": "excluirDados",
+    "label": "Apagar dados locais",
+    "category": "Aplicativo",
+    "keywords": [
+      "Apagar dados locais"
+    ],
+    "questions": [
+      "Como apagar meus dados?",
+      "Como excluir dados locais?"
+    ],
+    "answer": "Na Central de Privacidade, selecione o que deseja apagar e confira a confirmação.",
+    "related": [
+      "ajuda"
+    ],
+    "service": null,
+    "source": null,
+    "route": "route:10"
+  }
+]

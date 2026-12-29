@@ -1,0 +1,64 @@
+@media(max-width:1260px){
+nav{padding-right:64px}
+.float{z-index:4;right:8px;bottom:calc(env(safe-area-inset-bottom) + 10px);width:52px;height:52px}
+}
+@media(max-width:579px){
+.hero img{width:64%;right:-12%}
+.hero .btn{font-size:.8rem;padding:10px 12px}
+.hero .btn svg{display:none}
+.service{justify-content:flex-start;padding:14px 4px 9px}
+.service i{flex-shrink:0}
+.grid .service{font-size:.78rem}
+nav{padding-right:53px;padding-left:0}
+nav button{font-size:min(.74rem,3vw)}
+.float{right:4px;width:46px;height:46px;bottom:calc(env(safe-area-inset-bottom) + 13px)}
+}
+@media(max-width:349px){
+.grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.brand{font-size:.8rem}
+.hero article div{width:75%}
+}
+@media(min-width:580px){
+.top small{position:static;margin-left:auto;margin-right:12px;border:1px solid #ffffff45;border-radius:20px;padding:5px 11px;font-size:.74rem}
+.hero article{padding:30px;min-height:224px}
+.hero article div{width:52%}
+.hero img{width:62%;right:-10%}
+.hero h2{font-size:1.8rem}
+.controls{left:50%;transform:translateX(-50%)}
+.grid{gap:14px}
+.service{font-size:.93rem}
+.news{grid-template-columns:repeat(3,minmax(0,1fr))}
+aside{grid-template-columns:1fr 1fr}
+.juci{flex-direction:column;text-align:center;justify-content:center}
+nav button{font-size:.82rem}
+}
+@media(min-width:768px){
+header{padding:22px 0 32px}
+#head{flex-direction:row;align-items:center;font-size:1rem;margin:24px 0 0}
+h1{font-size:2rem}
+.search{width:49%;height:58px;padding:0 20px}
+main{padding-top:26px}
+.hero article{padding:32px 4%}
+.hero p{font-size:1rem;max-width:390px;margin:10px 0 20px}
+.hero img{width:auto;height:100%;right:-13%}
+h2{font-size:1.36rem}
+.columns{margin-top:30px}
+}
+@media(min-width:1261px){.float{right:14px;width:58px;height:58px}}
+@media(min-width:1000px){
+.hero img{right:0}
+.hero h2{font-size:2.12rem}
+.hero p{max-width:none}
+.columns{grid-template-columns:1.86fr 1fr;gap:26px}
+aside{grid-template-columns:1fr;gap:18px}
+.juci{flex-direction:row;text-align:left;padding:18px 12px}
+.juci h2,.stats h2{font-size:1.18rem}
+.service{min-height:136px;gap:12px;font-size:.96rem}
+.service i{width:54px;height:54px;border-radius:17px}
+.service svg{width:27px;height:27px}
+.stats{padding:20px 22px}
+.metrics{gap:16px}
+.metrics strong{font-size:1.38rem}
+nav button{flex-direction:row;gap:10px;font-size:.94rem}
+}
+

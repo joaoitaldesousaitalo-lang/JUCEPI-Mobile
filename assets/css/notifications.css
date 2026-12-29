@@ -1,0 +1,21 @@
+.inbox{max-width:920px;margin:auto}
+.inbox .u-head strong{font-size:1.16rem;color:var(--navy)}
+.inbox>.user-actions{margin:10px 0}
+.inbox .note{max-width:590px}
+#alert-body>p{margin:10px 0;color:var(--muted);font-size:.9rem}
+.notice{display:grid;grid-template-columns:39px minmax(0,1fr) 44px;gap:10px;margin:12px 0;--tone:#1479d1;border-left:4px solid var(--tone)}
+.notice[data-tone="Atenção"]{--tone:#ba7600}
+.notice[data-tone="Atualização"]{--tone:#128142}
+.notice[data-tone="Urgente"]{--tone:#dc2626}
+.notice.done{--tone:var(--muted);background:color-mix(in srgb,var(--paper) 82%,var(--bg))}
+.notice-icon{background:var(--tone);color:var(--paper);width:39px;height:39px;display:grid;place-items:center;border-radius:13px}
+.notice h3{margin:5px 0 10px;font-size:1.05rem}
+.notice.done h3{font-weight:580}
+.notice>button{align-self:start;border-radius:50%;background:var(--light)}
+.notice small{display:block}
+.contrast .notice-icon{color:white;background:black;border:1px solid white}
+nav .unread{position:absolute;top:5px;right:calc(50% - 24px);min-width:18px;line-height:18px;border-radius:16px;background:var(--alert);color:white;font-size:11px;padding-inline:4px}
+@media(min-width:1000px){nav .unread{top:13px;right:calc(50% - 62px)}}
+@media(max-width:460px){.notice{grid-template-columns:minmax(0,1fr) 44px}.notice-icon{grid-row:1}.notice>button{grid-area:1/2}.notice>div:nth-child(2){grid-column:1/-1}}
+@media(prefers-reduced-motion:no-preference){.pop{animation:badge .4s ease-out}}
+@keyframes badge{50%{transform:scale(1.32)}}

@@ -1,0 +1,32 @@
+{
+  "nome": "Junta Comercial do Estado do Piauí",
+  "sigla": "JUCEPI",
+  "cnpj": "06.690.994/0001-00",
+  "sede": {
+    "municipio": "Teresina",
+    "nome": "Sede da JUCEPI",
+    "endereco": "Rua General Osório, 3002",
+    "bairro": "Cabral",
+    "estado": "Piauí",
+    "cep": "64000-580"
+  },
+  "inicio": "07:30",
+  "fim": "13:30",
+  "dias": "Segunda a sexta-feira, exceto feriados.",
+  "fuso": "America/Fortaleza",
+  "telefone": "(86) 3230-8800",
+  "suporte": "(86) 3230-8810",
+  "celular": "(86) 98845-8745",
+  "email": "jucepi@jucepi.pi.gov.br",
+  "portal": "https://www.jucepi.pi.gov.br/",
+  "fonte": "https://portal.pi.gov.br/jucepi/endereco-e-horario-de-atendimento/",
+  "contato": "https://portal.pi.gov.br/jucepi/fale-conosco/",
+  "ouvidoria": "https://portal.pi.gov.br/jucepi/ouvidoria/",
+  "fala": "https://falabr.cgu.gov.br/",
+  "whatsapp": null,
+  "instagram": "https://www.instagram.com/jucepidigital/",
+  "fonteInstagram": "https://portal.pi.gov.br/jucepi/2023/12/01/jucepi-responde-perguntas-frequentes/",
+  "facebook": null,
+  "youtube": null,
+  "linkedin": null
+}

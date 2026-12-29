@@ -1,0 +1,47 @@
+[
+  {
+    "id": 0,
+    "titulo": "Serviços",
+    "tipo": "Informativo",
+    "prioridade": 2,
+    "descricao": "Experimente a busca por certidões.",
+    "dataPublicacao": "2026-12-18",
+    "hora": "10:30",
+    "dataInicio": "2026-12-18",
+    "dataEncerramento": null,
+    "fonte": "JUCEPI Mobile",
+    "urlOficial": null,
+    "lido": false,
+    "demonstrativo": true
+  },
+  {
+    "id": 1,
+    "titulo": "Novidades",
+    "tipo": "Atualização",
+    "prioridade": 1,
+    "descricao": "Salve os serviços mais usados nos favoritos.",
+    "dataPublicacao": "2026-12-12",
+    "hora": "09:10",
+    "dataInicio": "2026-12-12",
+    "dataEncerramento": null,
+    "fonte": "JUCEPI Mobile",
+    "urlOficial": null,
+    "lido": false,
+    "demonstrativo": true
+  },
+  {
+    "id": 2,
+    "titulo": "Acessibilidade",
+    "tipo": "Informativo",
+    "prioridade": 1,
+    "descricao": "Personalize o tamanho do texto no menu Mais.",
+    "dataPublicacao": "2026-12-05",
+    "hora": "15:00",
+    "dataInicio": "2026-12-05",
+    "dataEncerramento": null,
+    "fonte": "JUCEPI Mobile",
+    "urlOficial": null,
+    "lido": false,
+    "demonstrativo": true
+  }
+]

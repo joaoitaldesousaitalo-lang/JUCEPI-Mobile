@@ -1,0 +1,19 @@
+[
+  {
+    "key": "open",
+    "title": "Mais aberturas"
+  },
+  {
+    "key": "balance",
+    "title": "Maior saldo empresarial"
+  },
+  {
+    "key": "growth",
+    "title": "Maior crescimento das aberturas"
+  },
+  {
+    "key": "hours",
+    "title": "Menor tempo médio de abertura",
+    "ascending": true
+  }
+]
